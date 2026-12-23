@@ -18,7 +18,7 @@ read -sv defines.sv \
     serv_csr.v \
     serv_ctrl.v \
     serv_decode.v \
-    qerv_immdec.v \
+    serv_immdec.v \
     serv_mem_if.v \
     serv_rf_if.v \
     serv_rf_ram.v \
@@ -39,14 +39,14 @@ serv-src/rtl/serv_alu.v
 serv-src/rtl/serv_csr.v
 serv-src/rtl/serv_ctrl.v
 serv-src/rtl/serv_decode.v
-qerv-src/rtl/qerv_immdec.v
+serv-src/rtl/serv_immdec.v
 serv-src/rtl/serv_mem_if.v
 serv-src/rtl/serv_rf_if.v
 serv-src/rtl/serv_rf_ram.v
 serv-src/rtl/serv_rf_ram_if.v
 serv-src/rtl/serv_state.v
-qerv-src/rtl/serv_top.v
-qerv-src/rtl/serv_rf_top.v
+serv-src/rtl/serv_top.v
+serv-src/rtl/serv_rf_top.v
 ../../checks/rvfi_macros.vh
 
 [file defines.sv]
